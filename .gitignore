@@ -1,3 +1,6 @@
 MWI_2019_IHS-V_v06_M_CSV/
 survey2019.csv
 pmt_predictions/
+
+# Paper assets (figures exported from notebook outputs + LaTeX tables) for the Overleaf draft; the paper is submitted separately
+paper/
