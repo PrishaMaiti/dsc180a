@@ -1,0 +1,21 @@
+# Conda environment for reproducing the Malawi analysis.
+# Create it with:  conda env create -f environment.yml
+# Then activate:   conda activate malawi
+name: malawi
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.1.1
+  - pandas=2.2.3
+  - scikit-learn=1.5.2
+  - matplotlib=3.9.2
+  - scipy=1.15.2
+  - nbclient=0.10.2
+  - nbformat=5.10.4
+  - ipykernel
+  - jupyter
+  - pip
+  - pip:
+      # rvp is not on PyPI; pinned to the commit the results were produced with
+      - rvp @ git+https://github.com/unai-fa/relative-value-of-prediction.git@2935912589d2266895347df7bd9acd17728b80fa
