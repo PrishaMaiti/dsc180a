@@ -1,0 +1,19 @@
+% Place in Comparison of Results Between Ethiopia and Malawi (replaces "Table Z" in the text).
+% If the per-household budget paragraph is not in the paper, delete the last row.
+\begin{table}[htbp]
+\centering
+\caption{Prediction accuracy and relative value of prediction (RVP) in Ethiopia and Malawi. RVP is the welfare gain per dollar of data collection divided by the gain per dollar of capacity, at the status quo (5\% capacity, 20\% data coverage). Accuracy metrics are averaged over 100 train/test splits.}
+\label{tab:comparison}
+\begin{tabular}{lrr}
+\toprule
+ & Ethiopia & Malawi \\
+\midrule
+$R^2$ (log consumption)                & 0.531  & 0.637  \\
+Spearman rank correlation              & 0.714  & 0.763  \\
+Share of poor reached at 33\% capacity & 67.1\% & 66.9\% \\
+RVP, step utility                      & 1.01   & 0.57   \\
+RVP, CRRA utility                      & 28.4   & 2.64   \\
+Test households per split              & 1,174  & 2,859  \\
+\bottomrule
+\end{tabular}
+\end{table}

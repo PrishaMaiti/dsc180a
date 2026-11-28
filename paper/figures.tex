@@ -1,0 +1,92 @@
+% Figure blocks for the Results section. Paste each block into the subsection named above it.
+% Assumes the PNGs are uploaded to a figures/ folder in Overleaf and \usepackage{graphicx} is loaded.
+% Reference them in the text with Figure~\ref{fig:...}.
+
+% --- Description of Relevant Data, after the paragraph on household consumption ---
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig01_consumption_distribution.png}
+\caption{Distribution of annual consumption per person in Malawi (USD PPP, log scale; $n = 11{,}434$ households). The dashed line marks the national poverty line (\$542), below which 39\% of households fall.}
+\label{fig:cons_dist}
+\end{figure}
+
+% --- Description of Relevant Data, after the paragraph on the four feature groups ---
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig02_consumption_by_region.png}
+\caption{Median annual consumption per person by region and urban/rural area (USD PPP).}
+\label{fig:cons_region}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/fig03_assets_by_quintile.png}
+\caption{Share of households with selected assets and housing features, by consumption-per-person quintile.}
+\label{fig:assets_quintile}
+\end{figure}
+
+% --- Prediction Performance (replaces [Figure 4]) ---
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig04_pmt_calibration.png}
+\caption{PMT performance in Malawi. Left: predicted vs.\ actual log consumption for one split. Middle: mean predicted vs.\ mean actual log consumption by prediction decile, averaged over 100 splits; the dashed line is perfect calibration. Right: share of truly poor households (bottom 33\%) reached as program capacity grows, compared with perfect targeting and random allocation.}
+\label{fig:pmt}
+\end{figure}
+
+% --- Case Study 1 -> Welfare Surface Analysis (replaces [Figure 5]) ---
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.75\linewidth]{figures/fig05_cs1_step_surface.png}
+\caption{Welfare surface under step utility (Malawi). Welfare is normalized to its maximum. Arrows show the direction of fastest welfare improvement at three example configurations.}
+\label{fig:cs1_surface}
+\end{figure}
+
+% --- Case Study 1 -> Optimality Analysis (replaces [Figure 6]) ---
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.75\linewidth]{figures/fig06_cs1_step_optimality.png}
+\caption{Cost-efficiency of the status quo (5\% capacity, 20\% data) under step utility. The orange line is the iso-cost line through the status quo (\$100 per transfer, \$13 per household surveyed). $\nabla V$ is the welfare gradient and $\nabla c$ the cost gradient.}
+\label{fig:cs1_optimality}
+\end{figure}
+
+% --- Case Study 1 -> Expansion Path (replaces [Figure 7]) ---
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.75\linewidth]{figures/fig07_cs1_step_expansion.png}
+\caption{Optimal expansion path under step utility, overlaid on the welfare surface. Each point is the welfare-maximizing combination of capacity and data coverage for one budget between \$1,000 and \$100,000. Colors show welfare normalized to its maximum; values in the text are unnormalized.}
+\label{fig:cs1_expansion}
+\end{figure}
+
+% --- Case Study 2 -> Welfare Surface Analysis (replaces [Figure 8]) ---
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.75\linewidth]{figures/fig08_cs2_crra_surface.png}
+\caption{Welfare surface under CRRA utility ($\rho = 3$, \$100 transfer, Malawi). Arrows show the direction of fastest welfare improvement at three example configurations.}
+\label{fig:cs2_surface}
+\end{figure}
+
+% --- Case Study 2 -> Optimality Analysis (replaces [Figure 9]) ---
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.75\linewidth]{figures/fig09_cs2_crra_optimality.png}
+\caption{Cost-efficiency of the status quo under CRRA utility. The welfare gradient $\nabla V$ tilts toward data relative to the cost gradient $\nabla c$, so shifting funds toward data collection raises welfare at no extra cost.}
+\label{fig:cs2_optimality}
+\end{figure}
+
+% --- Case Study 2 -> Expansion Path (replaces [Figure 10]) ---
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.75\linewidth]{figures/fig10_cs2_crra_expansion.png}
+\caption{Optimal expansion path under CRRA utility, overlaid on the welfare surface. Each point is the welfare-maximizing combination of capacity and data coverage for one budget between \$1,000 and \$100,000. Data coverage reaches 100\% before capacity expands quickly.}
+\label{fig:cs2_expansion}
+\end{figure}
+
+% --- Comparison of Results Between Ethiopia and Malawi (new Figure 11) ---
+% In the text, change "The welfare surfaces show the same thing." to
+% "The welfare surfaces show the same thing (Figure~\ref{fig:eth_vs_mwi})."
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig11_crra_ethiopia_vs_malawi.png}
+\caption{CRRA welfare surfaces at the status quo in (a) Ethiopia and (b) Malawi. Ethiopia's contours are nearly horizontal and its welfare gradient points almost straight toward data; Malawi's surface is much closer to its step-utility surface.}
+\label{fig:eth_vs_mwi}
+\end{figure}
